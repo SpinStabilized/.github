@@ -1,0 +1,8 @@
+# Adds a "Sponsor" button to every public SpinStabilized repository that does
+# not have its own FUNDING.yml.
+ko_fi: spinstabilized
+
+# Other supported platforms, if you ever want them:
+# github: SpinStabilized        # GitHub Sponsors (requires enrollment)
+# buy_me_a_coffee: username
+# custom: ["https://example.com/donate"]
